@@ -10,7 +10,7 @@ st.set_page_config(
 st.markdown(
     """
     <style>
-    @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap');
+    @import url('[https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap](https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap)');
 
     html, body, [class*="css"] {
         font-family: 'Noto Sans KR', -apple-system, BlinkMacSystemFont, sans-serif;
@@ -44,4 +44,10 @@ st.markdown(
     }
 
     h2, h3 {
-        color: #C94A7C
+        color: #C94A7C !important;
+        font-weight: 600 !important;
+    }
+
+    .stTextInput > div > div > input,
+    .stNumberInput > div > div > input,
+    .stTextArea >
